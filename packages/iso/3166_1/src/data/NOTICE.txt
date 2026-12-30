@@ -1,0 +1,8 @@
+Source: UNCTAD Data Hub | United Nations Conference on Trade and Development Data Hub
+URL: https://unctadstat.unctad.org/EN/Classifications/DimCountries_Transcode_Iso3166-1_UnctadStat.pdf
+Licensed under the "Creative Commons Attribution 3.0 IGO" license (see https://unctadstat.unctad.org/EN/About.html#TERMS_OF_USE).
+
+Otherwise accessible via local copy at ./copy.pdf (full path "/packages/iso/3166_1/src/data/copy.pdf"),
+The local copy was made on the 30. December, 2026, and contains no modifications of the original document whatsoever.
+
+The UNCTAD does not sponsor, fund, endorse, nor is it affiliated with, this package.
