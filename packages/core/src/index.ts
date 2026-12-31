@@ -19,7 +19,7 @@ class BaseStandard<F extends string, T> {
     this.#verifiers = verifiers;
   }
 
-  check = (format: F, value: T) => {
+  readonly check = (format: F, value: T) => {
     const valid = this.#verifiers[format](value);
     return {
       valid,
@@ -30,14 +30,17 @@ class BaseStandard<F extends string, T> {
   };
 }
 
-export default function createStandard<T,F extends string>(
+const createStandard = <VerifierValueType, FormatNames extends string>(
   name: string,
   referenceStandard: string,
-  verifiers: Record<F, (x: T) => boolean>,
-) {
-  return new BaseStandard<F, T>({
+  verifiers: Record<FormatNames, (x: VerifierValueType) => boolean>,
+) =>
+  new BaseStandard<FormatNames, VerifierValueType>({
     name,
     referenceStandard,
     verifiers,
   });
-}
+
+
+
+export default createStandard;
