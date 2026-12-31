@@ -1,0 +1,6 @@
+{
+  "include": [
+    "ChocoLavaCake.d.ts",
+    "**/*.ts"
+  ]
+}
