@@ -1,0 +1,6 @@
+packages:
+  - "packages/**"
+  - "web"
+
+minimumReleaseAgeExclude:
+  - "@standardised/core@1.0.0"
