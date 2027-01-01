@@ -5,4 +5,6 @@
 // unless for some reason microsoft/TypeScript now says
 // it HAS TO BE "global.d.ts" and not "ChocoLavaCake.d.ts"
 
-declare type ID = `${string}-${string}-4${string}-${8 | 9 | "a" | "b"}${string}-${string}`; // UUIDv4
+type Publisher = "ISO"; // Add more as needed, e.g. ITU-T, IETF, etc.
+declare type HumanID = `${Publisher} ${string}`;
+declare type InternalID = `${string}-${string}-${string}-${string}-${string}`; // UUIDv4
