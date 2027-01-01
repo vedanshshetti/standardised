@@ -12,7 +12,7 @@ const meta: Record<
   { title: HumanID; desc: string; avImp: string[] }
 > = {
   [IDs[0][1]]: {
-    title: ID[0][0],
+    title: IDs[0][0],
     desc: "An implementation of the ISO 3166-1 Standards, defining the Alpha-2, Alpha-3 and Numeric Codes representing 249 countries, territories and areas of geographical interest.",
     avImp: ["JavaScript", "TypeScript"],
   },
